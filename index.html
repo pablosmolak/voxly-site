@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Voxly — Figurinhas com Áudio para WhatsApp Web</title>
+  <meta name="description" content="Crie figurinhas com áudio para WhatsApp Web a partir de Vídeo, Imagem ou GIF, com efeitos de voz e gravação no microfone. Processamento 100% local.">
+  <link rel="icon" type="image/svg+xml" href="./icon.svg">
+  <link rel="apple-touch-icon" href="./icon-128.png">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html">
+        <img src="./icon.svg" alt="" width="34" height="34">
+        <span>Voxly</span>
+        <span class="version-pill">v0.0.1</span>
+      </a>
+      <nav class="nav" aria-label="Navegação principal">
+        <a href="#recursos">Recursos</a>
+        <a href="#instalar">Instalar</a>
+        <a href="./privacidade.html">Privacidade</a>
+        <button type="button" class="theme-btn" id="theme-toggle" aria-pressed="false" aria-label="Alternar tema claro e escuro">
+          <span id="theme-label">Tema</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo" class="container">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-card">
+        <div>
+          <span class="eyebrow">Extensão para Chrome &amp; Edge · 100% Local</span>
+          <h1 id="hero-title">Figurinhas com áudio direto no WhatsApp Web</h1>
+          <p class="lead">
+            Transforme vídeos, imagens e GIFs em figurinhas WebP com áudio Opus sem sair do WhatsApp Web.
+            Inclui efeitos de voz, gravador de microfone e biblioteca local de packs.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#instalar">Como instalar e testar</a>
+            <a class="btn btn-secondary" href="./privacidade.html">Política de Privacidade</a>
+          </div>
+        </div>
+        <img class="hero-mark" src="./icon.svg" alt="Logotipo da extensão Voxly" width="112" height="112">
+      </div>
+    </section>
+
+    <section id="recursos" class="section" aria-labelledby="recursos-title">
+      <h2 id="recursos-title">O que a extensão faz</h2>
+      <div class="grid-2">
+        <article class="card">
+          <div class="card-head">
+            <span class="ic-badge" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="15" height="14" rx="3"/><path d="m17 10 5-3v10l-5-3"/></svg>
+            </span>
+            <h3>Vídeo, Imagem ou GIF + Áudio</h3>
+          </div>
+          <p>Recorte trechos de vídeo, junte imagens estáticas com som ou sincronize loops de GIF com áudio. Aceita colar mídia direto com <code>Ctrl+V</code>.</p>
+        </article>
+
+        <article class="card">
+          <div class="card-head">
+            <span class="ic-badge" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M2 14h4M10 8h4M18 16h4"/></svg>
+            </span>
+            <h3>Efeitos e Microfone</h3>
+          </div>
+          <p>Grave áudio de até 30 segundos pelo microfone e aplique presets (Limpo, Estourado, Esquilo, Grave, Rádio) ou ajuste fino de volume, velocidade, graves e fade.</p>
+        </article>
+
+        <article class="card">
+          <div class="card-head">
+            <span class="ic-badge" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+            </span>
+            <h3>Biblioteca e Packs .zip</h3>
+          </div>
+          <p>Salve suas criações no navegador via IndexedDB, organize por pack, reenvie com um clique ou exporte e importe coleções completas em <code>.zip</code>.</p>
+        </article>
+
+        <article class="card">
+          <div class="card-head">
+            <span class="ic-badge" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            </span>
+            <h3>Privacidade em primeiro lugar</h3>
+          </div>
+          <p>Todo processamento ocorre localmente usando WebCodecs e Web Audio API. Nenhum vídeo, áudio ou contato sai do seu computador.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="instalar" class="section" aria-labelledby="instalar-title">
+      <div class="card">
+        <h2 id="instalar-title">Como instalar manualmente (versão de testes)</h2>
+        <ol class="steps">
+          <li>Baixe e extraia o arquivo <code>voxly-v0.0.1.zip</code> em uma pasta fixa no seu computador (não apague a pasta após instalar).</li>
+          <li>Abra <code>chrome://extensions</code> no Google Chrome ou <code>edge://extensions</code> no Microsoft Edge.</li>
+          <li>Ative a opção <strong>Modo do desenvolvedor</strong> no canto superior direito.</li>
+          <li>Clique em <strong>Carregar sem compactação</strong> e selecione a pasta extraída (onde está o arquivo <code>manifest.json</code>).</li>
+          <li>Abra o <strong>WhatsApp Web</strong> (<code>https://web.whatsapp.com</code>) e clique no ícone verde do <strong>Voxly</strong> na barra lateral esquerda.</li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Voxly v0.0.1 · Pablo Smolak (<code>pablosmolak@gmail.com</code>)</span>
+      <div class="footer-links">
+        <a href="./privacidade.html">Política de Privacidade</a>
+        <a href="./privacidade.html#en">Privacy Policy (EN)</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (() => {
+      const root = document.documentElement;
+      const btn = document.getElementById("theme-toggle");
+      const lbl = document.getElementById("theme-label");
+      const isDark = () => {
+        const s = root.getAttribute("data-theme");
+        if (s) return s === "dark";
+        return window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+      };
+      const sync = () => {
+        const d = isDark();
+        btn.setAttribute("aria-pressed", String(d));
+        lbl.textContent = d ? "Modo claro" : "Modo escuro";
+      };
+      btn.addEventListener("click", () => {
+        root.setAttribute("data-theme", isDark() ? "light" : "dark");
+        sync();
+      });
+      sync();
+    })();
+  </script>
+</body>
+</html>
