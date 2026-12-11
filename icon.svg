@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <!-- Outer mint speech-bubble ring -->
+  <path d="M64 10c29.8 0 54 24.2 54 54s-24.2 54-54 54c-10.2 0-19.8-2.8-28-7.8L17 115l6.5-18.8C16.2 87.3 10 76.4 10 64 10 34.2 34.2 10 64 10z" fill="#9AE4C2"/>
+  <!-- Deep forest emerald interior -->
+  <path d="M64 18c25.4 0 46 20.6 46 46s-20.6 46-46 46c-9.1 0-17.6-2.7-24.8-7.2L26 106.4l4.8-14.2C23.8 84.7 18 74.9 18 64c0-25.4 20.6-46 46-46z" fill="#004D38"/>
+  <!-- Inner mint ring -->
+  <circle cx="64" cy="64" r="38" fill="none" stroke="#9AE4C2" stroke-width="5.5"/>
+  <!-- Intertwined white + mint double-stroke V -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="6.5">
+    <path d="M41 47l19 32 7-11.5" stroke="#FFFFFF"/>
+    <path d="M51 47l13 22 14-23" stroke="#9AE4C2"/>
+    <path d="M87 47L66 82" stroke="#9AE4C2"/>
+  </g>
+</svg>
