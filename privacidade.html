@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Política de Privacidade — Voxly</title>
+  <meta name="description" content="Política de Privacidade da extensão Voxly — Figurinhas com Áudio para WhatsApp Web. Processamento 100% local, zero coleta de dados.">
+  <link rel="icon" type="image/svg+xml" href="./icon.svg">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html">
+        <img src="./icon.svg" alt="" width="34" height="34">
+        <span>Voxly</span>
+        <span class="version-pill">v0.0.1</span>
+      </a>
+      <nav class="nav" aria-label="Navegação principal">
+        <a href="./index.html">Início</a>
+        <a href="./privacidade.html" aria-current="page">Privacidade</a>
+        <a href="#en" lang="en">English</a>
+        <button type="button" class="theme-btn" id="theme-toggle" aria-pressed="false" aria-label="Alternar tema claro e escuro">
+          <span id="theme-label">Tema</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo" class="container section">
+    <article class="prose">
+      <h1>Política de Privacidade — Voxly</h1>
+      <p><strong>Última atualização:</strong> dezembro de 2026 · <strong>Versão:</strong> 0.0.1 · <a href="#en" lang="en">Read in English</a></p>
+
+      <h2>1. Visão geral e coleta zero</h2>
+      <p>
+        A extensão <strong>Voxly</strong> foi projetada para funcionar <strong>100% localmente no navegador do usuário</strong>.
+        Não coletamos, armazenamos em servidores remotos, vendemos ou compartilhamos dados pessoais, mensagens, contatos,
+        arquivos de mídia ou figurinhas criadas por você.
+      </p>
+
+      <h2>2. Como suas mídias e áudios são processados</h2>
+      <p>
+        Todo processamento de vídeo, imagem, GIF e áudio (recorte, aplicação de efeitos, codificação WebP e Opus)
+        acontece exclusivamente na memória do seu computador usando APIs nativas do navegador (WebCodecs, Web Audio API e Canvas).
+        Se você optar por gravar pelo microfone, o áudio capturado é processado somente no seu dispositivo para gerar a figurinha solicitada.
+      </p>
+
+      <h2>3. Armazenamento local</h2>
+      <p>O Voxly salva informações apenas localmente no seu navegador:</p>
+      <ul>
+        <li><strong>Preferências visuais:</strong> idioma selecionado, tema (claro/escuro) e opções padrão de qualidade via <code>localStorage</code>.</li>
+        <li><strong>Biblioteca de figurinhas:</strong> figurinhas que você clicar em <em>Salvar</em> ficam guardadas localmente via <code>IndexedDB</code> até que você as exclua.</li>
+        <li><strong>Registro de diagnóstico (logs):</strong> eventos técnicos locais salvos via <code>chrome.storage.local</code> apenas para ajudar você a identificar erros caso clique em <em>Registro → Salvar log</em>. Números de telefone e IDs longos são mascarados automaticamente.</li>
+      </ul>
+
+      <h2>4. Permissões da extensão</h2>
+      <ul>
+        <li><code>storage</code>: utilizada exclusivamente para persistir o log técnico local e abrir a página de diagnóstico.</li>
+        <li><code>https://web.whatsapp.com/*</code> (<code>host_permissions</code>): necessária unicamente para exibir a interface do Voxly dentro do WhatsApp Web e enviar localmente as figurinhas criadas por você na conversa escolhida. A extensão não lê nem acessa outros sites.</li>
+      </ul>
+
+      <h2>5. Serviços de terceiros e rede</h2>
+      <p>
+        A extensão não realiza requisições para APIs externas, não possui rastreadores (analytics), não exibe anúncios
+        e não executa código remoto.
+      </p>
+
+      <h2>6. Contato</h2>
+      <p>
+        Em caso de dúvidas sobre esta Política de Privacidade, entre em contato com o desenvolvedor:
+        <strong>Pablo Smolak</strong> — <a href="mailto:pablosmolak@gmail.com">pablosmolak@gmail.com</a>.
+      </p>
+
+      <hr style="margin: 36px 0; border: 0; border-top: 1px solid var(--border);">
+
+      <section id="en" lang="en" aria-labelledby="en-title">
+        <h1 id="en-title">Privacy Policy — Voxly (English)</h1>
+        <p><strong>Last updated:</strong> December 2026 · <strong>Version:</strong> 0.0.1</p>
+
+        <h2>1. Zero data collection</h2>
+        <p>
+          <strong>Voxly</strong> runs <strong>100% locally in your browser</strong>. We do not collect, transmit to external servers,
+          sell, or share any personal data, contacts, messages, media files, or stickers you create.
+        </p>
+
+        <h2>2. Local media and audio processing</h2>
+        <p>
+          All video, image, GIF, and audio processing (trimming, audio effects, WebP and Opus encoding, and optional microphone recording)
+          is performed entirely on your device using built-in browser APIs (WebCodecs, Web Audio API, and Canvas).
+        </p>
+
+        <h2>3. Local storage only</h2>
+        <ul>
+          <li><strong>UI preferences:</strong> language, theme, and format defaults are saved locally in <code>localStorage</code>.</li>
+          <li><strong>Sticker library:</strong> stickers you explicitly save are stored locally in <code>IndexedDB</code> until you delete them.</li>
+          <li><strong>Diagnostic logs:</strong> stored locally in <code>chrome.storage.local</code> and exported only when you manually click <em>Save log</em>. Long numeric identifiers and phone numbers are masked automatically.</li>
+        </ul>
+
+        <h2>4. Permissions justification</h2>
+        <ul>
+          <li><code>storage</code>: used solely to store local diagnostic logs.</li>
+          <li><code>https://web.whatsapp.com/*</code>: used solely to mount the Voxly studio inside WhatsApp Web and publish your locally generated stickers into your chosen chat. No other websites are accessed.</li>
+        </ul>
+
+        <h2>5. Contact</h2>
+        <p>
+          Questions regarding this policy may be sent to <strong>Pablo Smolak</strong> at
+          <a href="mailto:pablosmolak@gmail.com">pablosmolak@gmail.com</a>.
+        </p>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Voxly v0.0.1 · Pablo Smolak (<code>pablosmolak@gmail.com</code>)</span>
+      <div class="footer-links">
+        <a href="./index.html">Página inicial</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (() => {
+      const root = document.documentElement;
+      const btn = document.getElementById("theme-toggle");
+      const lbl = document.getElementById("theme-label");
+      const isDark = () => {
+        const s = root.getAttribute("data-theme");
+        if (s) return s === "dark";
+        return window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+      };
+      const sync = () => {
+        const d = isDark();
+        btn.setAttribute("aria-pressed", String(d));
+        lbl.textContent = d ? "Modo claro" : "Modo escuro";
+      };
+      btn.addEventListener("click", () => {
+        root.setAttribute("data-theme", isDark() ? "light" : "dark");
+        sync();
+      });
+      sync();
+    })();
+  </script>
+</body>
+</html>
